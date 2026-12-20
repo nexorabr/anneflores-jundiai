@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Anne Flores &amp; Cestas | Jundiaí</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--mata:#16281d;--mata2:#0f1c14;--champ:#ecd3b0;--pink:#b8246a;--laco:#f6c1d3;--creme:#fbf4ea;--tinta:#2a1a1f;--m:clamp(20px,5vw,72px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 Sora,system-ui,sans-serif;color:var(--tinta);background:var(--creme)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Gilda Display',serif;font-weight:400;line-height:1.05}
+a{color:inherit}
+.w{padding:clamp(64px,9vw,120px) var(--m)}
+.rot{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--pink);margin-bottom:14px}
+.esc .rot{color:var(--laco)}
+.esc{background:var(--mata);color:var(--creme)}
+h2{font-size:clamp(34px,6vw,64px);margin-bottom:28px;max-width:14ch}
+.btn{display:inline-block;padding:16px 26px;background:var(--pink);color:#fff;text-decoration:none;font-weight:600;border-radius:4px;min-height:48px}
+.btn.l{background:var(--laco);color:var(--mata2)}
+.mosq{height:34px;background:radial-gradient(circle,var(--champ) 2.2px,transparent 3px) 0 0/22px 22px,radial-gradient(circle,var(--champ) 1.4px,transparent 2px) 11px 11px/22px 22px;background-color:var(--mata2);opacity:1}
+.mosq.c{background-color:var(--creme);background-image:radial-gradient(circle,#d9b98a 2.2px,transparent 3px),radial-gradient(circle,#d9b98a 1.4px,transparent 2px);background-size:22px 22px;background-position:0 0,11px 11px}
+/* topo */
+.top{display:grid;grid-template-columns:minmax(0,1fr);background:var(--mata);color:var(--creme)}
+.top .foto{aspect-ratio:4/5;max-height:640px;overflow:hidden}
+.top .foto img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:36px var(--m) 56px}
+.top h1{font-size:clamp(46px,13vw,120px);color:var(--champ);margin:8px 0 18px}
+.top h1 em{font-style:normal;color:var(--laco)}
+.top p.s{max-width:34ch;margin-bottom:26px;font-size:18px}
+.bt{display:flex;gap:12px;flex-wrap:wrap}
+.nome{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--laco);font-weight:600}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(900px,100vh)}
+.top .foto{order:2;aspect-ratio:auto;max-height:none;height:100%}.top .tx{order:1;align-self:center;padding:60px var(--m)}}
+/* nota */
+.faixa{background:var(--laco);color:var(--mata2);padding:22px var(--m);display:flex;gap:18px;align-items:center;justify-content:center;flex-wrap:wrap;font-weight:600;text-align:center}
+.faixa b{font:400 44px/1 'Gilda Display',serif}
+.faixa svg{width:56px;flex:none}
+/* vitrine */
+.vit{background:var(--creme)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:#fff;border:1px solid #e6d2b3;display:flex;flex-direction:column;min-width:0;position:relative}
+.card .pic{aspect-ratio:4/5}.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:16px 14px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.no{font:400 15px 'Gilda Display',serif;color:var(--pink)}
+.card h3{font-size:clamp(20px,5vw,28px)}
+.card p{font-size:14.5px;flex:1}
+.pedir{align-self:flex-start;margin-top:6px;padding:12px 18px;border:1.5px solid var(--pink);color:var(--pink);text-decoration:none;font-weight:600;font-size:14.5px;border-radius:4px;min-height:44px;display:inline-flex;align-items:center}
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:var(--pink);z-index:2}
+@media(min-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.cb{padding:20px}}
+/* loja */
+.loja{display:grid;gap:30px;grid-template-columns:minmax(0,1fr);align-items:center}
+.loja .pic img{width:100%}
+.loja p{max-width:44ch;margin-bottom:18px}
+@media(min-width:900px){.loja{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+/* perto */
+.perto{background:var(--champ)}
+.perto .in{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.perto .pic{aspect-ratio:1/1}.perto .pic img{width:100%;height:100%;object-fit:cover}
+.perto p{max-width:42ch;margin-bottom:14px}
+@media(min-width:900px){.perto .in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}}
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g .pic{height:100%}.g img{width:100%;height:100%;object-fit:cover}
+.g1,.g6{grid-column:1/-1}.g1 .pic,.g6 .pic{aspect-ratio:16/9}
+.g2 .pic,.g3 .pic,.g4 .pic,.g5 .pic{aspect-ratio:4/5}
+@media(min-width:900px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.g1,.g6{grid-column:span 2}.g1 .pic,.g6 .pic{aspect-ratio:auto}.g1,.g6{aspect-ratio:auto}}
+/* depoimentos */
+.dps{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.dp{background:var(--mata2);border-left:5px solid var(--laco);padding:24px 22px}
+.dp p{font:400 20px/1.35 'Gilda Display',serif;color:var(--creme);margin-bottom:14px}
+.dp footer{font-size:13px;color:var(--champ);letter-spacing:.04em}
+@media(min-width:900px){.dps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+.ped{background:var(--laco);color:var(--mata2)}
+.ped .rot{color:#7a1747}
+form{max-width:640px;display:grid;gap:16px}
+fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+legend{font:400 22px 'Gilda Display',serif;margin-bottom:12px}
+fieldset label{background:#fff;border:1.5px solid var(--mata2);padding:12px 14px;display:flex;align-items:center;font-weight:500;border-radius:4px}
+fieldset label:has(input[type=checkbox]:checked){background:var(--mata2);color:var(--creme)}
+label:has(:focus-visible){outline:3px solid var(--pink);outline-offset:2px}
+form>label{font-weight:600}
+input[type=text]{padding:12px 14px;border:1.5px solid var(--mata2);border-radius:4px;font-family:inherit;background:#fff}
+[data-msg]{background:#fff;padding:14px;border-radius:4px;font-size:15px}
+.ped .btn{background:var(--mata2);justify-self:start}
+/* duvidas */
+details{border-bottom:1px solid #d9b98a;max-width:760px}
+summary{font:400 22px 'Gilda Display',serif;padding:10px 0}
+details p{padding:0 0 18px;max-width:60ch}
+/* horario */
+.hor{display:grid;gap:36px;grid-template-columns:minmax(0,1fr)}
+.hor ul{list-style:none;padding:0;max-width:420px}
+.hor li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #3d5a47}
+
+.hor address{font-style:normal;font-size:19px;margin-bottom:22px}
+@media(min-width:900px){.hor{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+footer.rd{background:var(--mata2);color:var(--champ);padding:28px var(--m) 110px;font-size:14px}
+#fx{position:fixed;left:16px;right:16px;bottom:14px;z-index:20;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.28);transform:translateY(170%);transition:transform .3s}
+#fx.on{transform:none}
+@media(min-width:900px){#fx{display:none}footer.rd{padding-bottom:28px}}
+</style></head><body>
+<header class="top">
+ <div class="foto" data-abre="0"><img src="img/hero.jpg" alt="Buquê de rosas champanhe com mosquitinho e laço rosa"></div>
+ <div class="tx">
+  <p class="nome" data-abre="1">Floricultura · Jundiaí</p>
+  <h1 data-abre="2">Anne Flores <em>&amp; Cestas</em></h1>
+  <p class="s" data-abre="3">Buquês, cestas e arranjos embrulhados com laço. Escolha o seu e peça pelo WhatsApp.</p>
+  <div class="bt" data-abre="4"><a data-btn class="btn l" href="https://wa.me/5511950705709?text=Oi%2C%20Anne%20Flores%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn" href="#vitrine">Ver os arranjos</a></div>
+ </div>
+</header>
+<div class="faixa"><svg viewBox="0 0 60 40" aria-hidden="true"><path d="M30 20C22 6 6 4 6 14s16 8 24 6c8 2 24 4 24-6S38 6 30 20z" fill="#b8246a"/><circle cx="30" cy="20" r="5" fill="#8f1a52"/><path d="M26 24L18 38M34 24l8 14" stroke="#b8246a" stroke-width="4" fill="none"/></svg><b>4,6</b><span>nota no Google · 69 avaliações</span></div>
+<div class="mosq"></div>
+<section class="w vit" id="vitrine"><p class="rot">Vitrine</p><h2 data-entra="sobe">Seis jeitos de presentear</h2><div class="grid"><article class="card" data-entra="foto"><div class="pic"><img src="img/i1.jpg" alt="Buquê de rosas champanhe" loading="lazy"></div><div class="cb"><span class="no">01</span><h3>Buquê de rosas champanhe</h3><p>Rosas cor de champanhe com mosquitinho, folhagem e laço rosa.</p><a data-btn class="pedir" href="https://wa.me/5511950705709?text=Oi%2C%20Anne%20Flores%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Buqu%C3%AA%20de%20rosas%20champanhe.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/i2.jpg" alt="Girassóis e rosas pink" loading="lazy"></div><div class="cb"><span class="no">02</span><h3>Girassóis e rosas pink</h3><p>Girassóis e rosas pink com folhagem, no papel estampado.</p><a data-btn class="pedir" href="https://wa.me/5511950705709?text=Oi%2C%20Anne%20Flores%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Girass%C3%B3is%20e%20rosas%20pink.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/i3.jpg" alt="Orquídea no cesto de vime" loading="lazy"></div><div class="cb"><span class="no">03</span><h3>Orquídea no cesto de vime</h3><p>Orquídea branca em cesto de vime, com barbante.</p><a data-btn class="pedir" href="https://wa.me/5511950705709?text=Oi%2C%20Anne%20Flores%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Orqu%C3%ADdea%20no%20cesto%20de%20vime.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/i4.jpg" alt="Cestas embrulhadas" loading="lazy"></div><div class="cb"><span class="no">04</span><h3>Cestas embrulhadas</h3><p>Cestas e arranjos embrulhados em celofane, com laço.</p><a data-btn class="pedir" href="https://wa.me/5511950705709?text=Oi%2C%20Anne%20Flores%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Cestas%20embrulhadas.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/i5.jpg" alt="Rosas vermelhas" loading="lazy"></div><div class="cb"><span class="no">05</span><h3>Rosas vermelhas</h3><p>Rosas vermelhas e arranjos na estante da loja.</p><a data-btn class="pedir" href="https://wa.me/5511950705709?text=Oi%2C%20Anne%20Flores%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Rosas%20vermelhas.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/i6.jpg" alt="Vasos e arranjos" loading="lazy"></div><div class="cb"><span class="no">06</span><h3>Vasos e arranjos</h3><p>Vasos e arranjos nas prateleiras de madeira.</p><a data-btn class="pedir" href="https://wa.me/5511950705709?text=Oi%2C%20Anne%20Flores%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Vasos%20e%20arranjos.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article></div></section>
+<div class="mosq c"></div>
+<section class="w esc"><div class="loja"><div data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Porta aberta da loja com vasos na calçada" loading="lazy"></div></div>
+<div><p class="rot">A loja</p><h2 data-entra="sobe">Porta aberta e vasos na calçada</h2><p data-palavras>Na Rua Haydée Dumangin Mojola, a loja recebe quem passa com vasos na calçada e arranjos embrulhados lá dentro.</p><a data-btn class="btn l" href="#horario">Ver horário e endereço</a></div></div></section>
+<section class="w perto"><div class="in"><div data-entra="foto"><div class="pic"><img src="img/perto.jpg" alt="Prateleira de madeira com vasos e arranjos" loading="lazy"></div></div>
+<div><p class="rot">De pertinho</p><h2 data-entra="sobe">Prateleiras cheias de cor</h2><p>Vasos, orquídeas e arranjos pequenos ocupam as prateleiras de madeira da loja.</p><p>Não achou o que queria nas fotos? Chame no WhatsApp e pergunte.</p><a data-btn class="btn" href="https://wa.me/5511950705709?text=Oi%2C%20Anne%20Flores%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Perguntar no WhatsApp</a></div></div></section>
+<section class="w"><p class="rot">Galeria</p><h2 data-entra="sobe">Mais flores, mais laços</h2><div class="gal"><div class="g g1" data-entra="foto"><div class="pic"><img src="img/g1.jpg" alt="Foto da Anne Flores" loading="lazy"></div></div><div class="g g2" data-entra="foto"><div class="pic"><img src="img/g2.jpg" alt="Foto da Anne Flores" loading="lazy"></div></div><div class="g g3" data-entra="foto"><div class="pic"><img src="img/g3.jpg" alt="Foto da Anne Flores" loading="lazy"></div></div><div class="g g4" data-entra="foto"><div class="pic"><img src="img/g4.jpg" alt="Foto da Anne Flores" loading="lazy"></div></div><div class="g g5" data-entra="foto"><div class="pic"><img src="img/g5.jpg" alt="Foto da Anne Flores" loading="lazy"></div></div><div class="g g6" data-entra="foto"><div class="pic"><img src="img/g6.jpg" alt="Foto da Anne Flores" loading="lazy"></div></div></div></section>
+<section class="w esc"><p class="rot">Depoimentos</p><h2 data-entra="sobe">Quem deu 5 estrelas</h2><div class="dps"><blockquote class="dp"><p>“Comprei dois buquês, um para presentear minha mãe e outro minha sogra, e amei! As flores estavam lindas e deu para ver todo o carinho e capricho em cada detalhe, perfeito até a entrega super prestativo! Eu recomendo!”</p><footer>Tamires A. · 5 estrelas no Google</footer></blockquote><blockquote class="dp"><p>“Ela arrasa, sempre ficam lindos seus arranjos, valor justo e flores saudáveis e lindas”</p><footer>Giselle F. · 5 estrelas no Google</footer></blockquote><blockquote class="dp"><p>“Atendimento nossa 10, flores lindas, fiz uma surpresa pra minha esposa com um buquê, ela nunca tinha ganhado um, quando presenteei, os olhos dela até brilharam, super recomendo, atendimento rápido e excelente”</p><footer>Jubileu J. · 5 estrelas no Google</footer></blockquote><blockquote class="dp"><p>“Serviço sensacional.... Desde o atendimento caloroso com minhas necessidades ate o momento onde encontro exatamente o que eu busco, amo e sempre indico”</p><footer>Elaine S. · 5 estrelas no Google</footer></blockquote><blockquote class="dp"><p>“Flores Lindas, entrega rápida e bem cuidado! Excelente Atendimento, Fiquei muito Satisfeito. Recomendo Demais”</p><footer>Fernando R. · 5 estrelas no Google</footer></blockquote></div></section>
+<section class="w ped" id="pedido"><p class="rot">Monte o pedido</p><h2>O que vai hoje?</h2>
+<form data-pedido="5511950705709" data-oi="Oi, Anne Flores! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor e como combinamos?">
+<fieldset><legend>Escolha o que quer</legend>
+<label><input type="checkbox" value="um buquê de rosas" checked>Buquê de rosas</label>
+<label><input type="checkbox" value="girassóis e rosas">Girassóis e rosas</label>
+<label><input type="checkbox" value="uma orquídea">Orquídea</label>
+<label><input type="checkbox" value="uma cesta">Cesta</label>
+<label><input type="checkbox" value="um arranjo">Arranjo</label>
+<label><input type="checkbox" value="um vaso">Vaso</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quem, cor preferida">
+<p data-msg aria-live="polite">Oi, Anne Flores! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5511950705709" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></section>
+<section class="w"><p class="rot">Dúvidas</p><h2>Perguntas rápidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Escolha acima o que você quer e toque em enviar: a mensagem já vai pronta para o WhatsApp da Anne Flores.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa, de acordo com o que você escolher. Pergunte no WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp para combinar.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sexta, das 10h às 18h. Sábado, das 9h às 13h. Domingo fechado.</p></details>
+<details><summary>Posso ir até a loja?</summary><p>Pode. Fica na R. Haydée Dumangin Mojola, 262, Jardim do Lago, Jundiaí.</p></details>
+<details><summary>Dá para encomendar um arranjo diferente?</summary><p>Pergunte no WhatsApp.</p></details></section>
+<section class="w esc" id="horario"><div class="hor"><div><p class="rot">Horário e endereço</p><h2>Venha nos ver</h2><address>R. Haydée Dumangin Mojola, 262<br>Jardim do Lago, Jundiaí – SP<br>13203-720</address><a data-btn class="btn l" href="https://maps.google.com/?cid=1401541092536541711" target="_blank" rel="noopener">Abrir no mapa</a></div>
+<ul><li><span>Segunda a sexta</span><span>10h – 18h</span></li><li><span>Sábado</span><span>9h – 13h</span></li><li><span>Domingo</span><span>Fechado</span></li></ul></div></section>
+<footer class="rd">Anne Flores &amp; Cestas · Jundiaí</footer>
+<a id="fx" data-btn class="btn" href="https://wa.me/5511950705709?text=Oi%2C%20Anne%20Flores%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+</body></html>
